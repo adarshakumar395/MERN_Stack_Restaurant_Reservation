@@ -1,0 +1,3 @@
+First go to the frontend and backend both and install -> npm install
+
+Now , open integerated terminla for both frontend and backend and run -> npm run dev in frontend and npm start in backend
